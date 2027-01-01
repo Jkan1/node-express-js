@@ -58,30 +58,30 @@
         "fromNumber": "XXXX"
     },
     "JWT_SERVICE": {
-        "jwt_secret": "worldisfullofdevelopers"
+        "jwt_secret": "***"
     },
     "emailService": {
         "domain": "sandbox041994f63993430caed4f35a3c1047ce.mailgun.org",
         "from": "syedasad0@gmail.com",
-        "apiKey": "10a46de058672dcf430b3a2e16e1365d-cb3791c4-1c0969f8",
-        "smtp_password": "f5c9363178c9fe1c1d0f6baac0e8d247-cb3791c4-ef980569"
+        "apiKey": "***",
+        "smtp_password": "***"
     },
     "sendGrid": {
-        "sendgrid_api_key": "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",
+        "sendgrid_api_key": "***",
         "fromEmail": "syedasad0@gmail.com"
     },
     "otpService": {
-        "auth_key": "1XXXXXXXX5",
+        "auth_key": "***",
         "sender_id": "XXXXX",
         "template_id": "XXXXX"
     },
     "fcmKey": {
-        "android": "AAAA45OXXXXXXXXXXXXvUlN3Ha9V5BxgY48R4PXeu6PHIxWYmZdz32J7qYK9yFDXFuu6hQHQ8wGSnCy-XXXXXXXX",
-        "ios": "AAAA45OXXXXXXXXXXXXvUlN3Ha9V5BxgY48R4PXeu6PHIxWYmZdz32J7qYK9yFDXFuu6hQHQ8wGSnCy-XXXXXXXX"
+        "android": "***",
+        "ios": "***"
     },
     "fcmKeyUser": {
-        "android": "AAAA45OXXXXXXXXXXXXvUlN3Ha9V5BxgY48R4PXeu6PHIxWYmZdz32J7qYK9yFDXFuu6hQHQ8wGSnCy-XXXXXXXX",
-        "ios": "AAAA45OXXXXXXXXXXXXvUlN3Ha9V5BxgY48R4PXeu6PHIxWYmZdz32J7qYK9yFDXFuu6hQHQ8wGSnCy-XXXXXXXX"
+        "android": "***",
+        "ios": "***"
     },
     "exportUrl":"http://appgrowthcompany.com:4023/static/admin/"
 }
