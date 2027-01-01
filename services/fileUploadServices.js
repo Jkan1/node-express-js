@@ -1,7 +1,7 @@
 const awsSdk = require('aws-sdk');
 const fs = require('fs');
 const path = require('path');
-const s3 = new awsSdk.S3({accessKeyId: "AKIAJFOU3XDWZAUE7EHQ" , secretAccessKey: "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"});
+const s3 = new awsSdk.S3({accessKeyId: "***" , secretAccessKey: "***"});
 exports.uploadFileToS3 = uploadFileToS3;
 exports.readFileToUpload = readFileToUpload;
 
